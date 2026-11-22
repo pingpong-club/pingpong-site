@@ -52,7 +52,7 @@ The Concord-Carlisle Chapter is based out of Concord-Carlisle Regional High Scho
 {{< position name="Maxwell Booth" position="Instagram Manager" >}}
 {{< div-end >}}
 
-### Volunteers
+{{< details title="Volunteers" >}}
 
 We would also like to recognize our tournament volunteers, who make our fundraising efforts possible.
 
@@ -71,7 +71,9 @@ We would also like to recognize our tournament volunteers, who make our fundrais
 {{< position name="Dongyi Yang" >}}
 {{< div-end >}}
 
-### Graduates
+{{< details-end >}}
+
+{{< details title="Graduates" >}}
 
 We'd also like to recognize our previous members, who have now graduated and whose contributions are not forgotten.
 
@@ -82,8 +84,21 @@ We'd also like to recognize our previous members, who have now graduated and who
 
 {{< details-end >}}
 
+{{< details-end >}}
+
 {{< details title="Lexington Chapter" >}}
 
 The Lexington Chapter is based out of Lexington High School
+
+{{< position name="Arun" position="Chapter Co-President" >}}
+{{< position name="Vishwa" position="Chapter Co-President" >}}
+
+{{< details-end >}}
+
+{{< details title="Arlington Chapter" >}}
+
+The Arlington Chapter is based out of Arlington High School
+
+{{< position name="Ezra Perez" position="Chapter President" >}}
 
 {{< details-end >}}
