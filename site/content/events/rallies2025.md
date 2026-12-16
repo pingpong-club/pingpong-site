@@ -2,7 +2,7 @@
 title = "Rallies for Cancer 2025"
 date = "2025-09-20T00:00:00-00:00"
 description = "Rallies for Cancer 2025"
-image = "/img/rallies2025.jpg"
+image = "/img/rallies2025.png"
 +++
 
 Our largest tournament to date, raising $1500+ for Kicks for Cancer

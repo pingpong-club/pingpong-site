@@ -2,7 +2,7 @@
 title = "Rallies for Cancer 2026"
 date = "2026-09-19T00:00:00-00:00"
 description = "Rallies for Cancer 2026"
-image = "/img/rallies2026.png"
+image = "/img/rallies2026.jpg"
 +++
 
 A major, inter-community event, raising $1000+ for Kicks for Cancer
