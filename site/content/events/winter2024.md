@@ -2,7 +2,7 @@
 title = "Winter Tournament 2024"
 date = "2024-12-20T00:00:00-00:00"
 description = "Winter Tournament 2024"
-image = "/img/winter2024.jpg"
+image = "/img/winter2024.png"
 +++
 
 Our first annual winter tournament, raising $850+ for Alzheimer's research.

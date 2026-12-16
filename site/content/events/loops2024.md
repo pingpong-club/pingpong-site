@@ -2,7 +2,7 @@
 title = "Loops for Cancer 2024"
 date = "2024-09-25T00:00:00-00:00"
 description = "Raised $250+ for Kicks for Cancer"
-image = "/img/loops2024.jpg"
+image = "/img/loops2024.png"
 +++
 
 Our first tournament, raising $250+ for Kicks for Cancer.
