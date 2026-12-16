@@ -7,10 +7,10 @@ author = "Jason Shang"
 
 ## Winter Tournament
 
-**Date/Time:** December 23rd, 11:30 a.m. - 1:30 p.m.
+The Winter Tournament will be supporting concussion and CTE research at the [Concussion and CTE Foundation](https://concussionandcte.org/#). Please donate to CC athlete [Solon Murphy's fundraiser](https://give.concussionandcte.org/fundraiser/7055653)!
 
-**Location:** CCHS Cafeteria
-
+**Date/Time:** December 23rd, 11:30 a.m. - 1:30 p.m. \\
+**Location:** CCHS Cafeteria \\
 **Sign-ups:** [Google Sheets](https://docs.google.com/spreadsheets/d/1Gt6GisY0zKxYgTE8K_ZqjkA2tECNQvfu5J5pHx07mt4/edit?usp=sharing)
 
 Early sign-ups will be $5. The price at the door is $8.
